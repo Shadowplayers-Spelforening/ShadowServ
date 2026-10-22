@@ -23,13 +23,13 @@
   },
   "homepage": "https://github.com/Shadowplayers-spf/ShadowServ#readme",
   "dependencies": {
-    "axios": "^1.17.0",
+    "axios": "^1.20.0",
     "bcrypt": "^6.0.0",
-    "express": "^5.2.1",
-    "multer": "^2.1.1",
+    "express": "^5.3.0",
+    "multer": "^2.4.0",
     "mysql": "^2.18.1",
-    "n": "^10.2.0",
-    "sharp": "^0.35.1",
-    "socket.io": "^4.8.3"
+    "n": "^11.0.0",
+    "sharp": "^0.35.5",
+    "socket.io": "^4.8.4"
   }
 }
